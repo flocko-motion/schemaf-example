@@ -1,9 +1,9 @@
 module schemaf.local/schemaf-example
 
-go 1.27.4
+go 1.27.5
 
 require (
-	github.com/flocko-motion/schemaf v1.26.0
+	github.com/flocko-motion/schemaf v1.27.0
 	github.com/oapi-codegen/runtime v1.8.0
 )
 
